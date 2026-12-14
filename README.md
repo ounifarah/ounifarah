@@ -1,6 +1,6 @@
 # 💫 About Me:
 🎓 Business Intelligence Graduate from the Faculty of Economic Sciences and Management of Tunis (FSEGT)<br><br>
-🎓 TEK-UP Student
+🎓 Engineering Student at TEK-UP
 <br><br>
 💼AI & Data Engineering | 📍 Based in Tunis, Tunisia<br><br>
 📫 Contact: ounifarah95@gmail.com <br><br>
