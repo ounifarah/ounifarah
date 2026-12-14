@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Business Intelligence Graduate at the Faculty of Economic Sciences and Management of Tunis (FSEGT)<br><br>
+🎓 Business Intelligence Graduate from the Faculty of Economic Sciences and Management of Tunis (FSEGT)<br><br>
 🎓 TEK-UP Student
 <br><br>
 💼AI & Data Engineering | 📍 Based in Tunis, Tunisia<br><br>
